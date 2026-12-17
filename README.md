@@ -36,11 +36,14 @@ A team-built data lake for a veterinary clinic whose visits, clinical notes and 
   <img src="assets/tech-stack.svg" width="100%" alt="Python, C++, SQL, PL/SQL, Bash, PostgreSQL, MySQL, MongoDB, Chroma, Weaviate, LangChain, LangGraph, Langflow, Langfuse, SGLang, scikit-learn, Hugging Face, FastAPI, Ollama, Docker, Git" />
 </p>
 
-## GitHub stats
+## Contribution graph
 
 <p align="center">
-  <img height="195" src="https://github-readme-stats.vercel.app/api?username=aat0ut&show_icons=true&theme=react&bg_color=0D1117&title_color=3DDC97&icon_color=7CE3FF&hide_border=true" alt="GitHub stats" />
-  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aat0ut&layout=donut&langs_count=6&theme=react&bg_color=0D1117&title_color=3DDC97&hide_border=true" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aat0ut/aat0ut/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aat0ut/aat0ut/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/aat0ut/aat0ut/output/pacman-contribution-graph.svg">
+</picture>
 </p>
 
 ## Contact me
@@ -48,5 +51,5 @@ A team-built data lake for a veterinary clinic whose visits, clinical notes and 
 <p align="center">
   <a href="https://github.com/aat0ut"><img alt="GitHub" src="https://img.shields.io/badge/-aat0ut-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/abdallah-atout-5b6297263"><img alt="LinkedIn" src="https://img.shields.io/badge/-Abdallah_Atout-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:atout2007@gmail.com"><img alt="Email" src="https://img.shields.io/badge/-atout2007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:atout2007@gmail.com"><img alt="Email" src="https://img.shields.io/badge/-atout2007%40gmail.com-0F8A6A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
