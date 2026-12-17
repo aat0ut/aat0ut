@@ -39,14 +39,14 @@ A team-built data lake for a veterinary clinic whose visits, clinical notes and 
 ## GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aat0ut&show_icons=true&theme=react&bg_color=0D1117&title_color=58A6FF&icon_color=3FD0C9&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aat0ut&layout=compact&theme=react&bg_color=0D1117&title_color=58A6FF&hide_border=true" alt="Top languages" />
+  <img height="195" src="https://github-readme-stats.vercel.app/api?username=aat0ut&show_icons=true&theme=react&bg_color=0D1117&title_color=3DDC97&icon_color=7CE3FF&hide_border=true" alt="GitHub stats" />
+  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aat0ut&layout=donut&langs_count=6&theme=react&bg_color=0D1117&title_color=3DDC97&hide_border=true" alt="Top languages" />
 </p>
 
 ## Contact me
 
 <p align="center">
-  <a href="https://github.com/aat0ut"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-aat0ut-30363D?style=for-the-badge&logo=github&logoColor=white&labelColor=181717"/></a>
-  <a href="https://www.linkedin.com/in/abdallah-atout-5b6297263"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Abdallah_Atout-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2"/></a>
-  <a href="mailto:atout2007@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-atout2007@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=C5372B"/></a>
+  <a href="https://github.com/aat0ut"><img alt="GitHub" src="https://img.shields.io/badge/-aat0ut-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/abdallah-atout-5b6297263"><img alt="LinkedIn" src="https://img.shields.io/badge/-Abdallah_Atout-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:atout2007@gmail.com"><img alt="Email" src="https://img.shields.io/badge/-atout2007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
