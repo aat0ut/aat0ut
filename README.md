@@ -12,20 +12,26 @@
 
 A stacked XGBoost, LightGBM and Random Forest ensemble reaches **0.885 R²** on Dubai Land Department records, every prediction is broken down with SHAP, and a fully local Qwen2.5 agent answers questions about any valuation without calling an external API.
 
-<sub>Python · XGBoost · LightGBM · SHAP · Ollama · Docker &nbsp;&nbsp; <a href="https://github.com/aat0ut/PropTech-AVM">View repo</a></sub>
+<img src="assets/tools-avm.svg#gh-dark-mode-only" width="100%" alt="Built with Python, XGBoost, LightGBM, SHAP, Ollama, Docker" /><img src="assets/tools-avm-light.svg#gh-light-mode-only" width="100%" alt="Built with Python, XGBoost, LightGBM, SHAP, Ollama, Docker" />
+
+<a href="https://github.com/aat0ut/PropTech-AVM">View repo →</a>
 
 <img src="assets/project-watt.svg#gh-dark-mode-only" width="100%" alt="Watt the AI" /><img src="assets/project-watt-light.svg#gh-light-mode-only" width="100%" alt="Watt the AI" />
 
 **40k+** YouTube comments about AI's environmental impact, plus Hacker News, arXiv and OpenAlex, run through sentiment, topic modeling and relation extraction, then made searchable with hybrid RAG and an agentic query router.
 
-<sub>Python · spaCy · BERTopic · Chroma · MLflow · Streamlit &nbsp;&nbsp; <a href="https://github.com/aat0ut/watt-the-ai">View repo</a></sub>
+<img src="assets/tools-watt.svg#gh-dark-mode-only" width="100%" alt="Built with Python, spaCy, BERTopic, Chroma, MLflow, Streamlit" /><img src="assets/tools-watt-light.svg#gh-light-mode-only" width="100%" alt="Built with Python, spaCy, BERTopic, Chroma, MLflow, Streamlit" />
+
+<a href="https://github.com/aat0ut/watt-the-ai">View repo →</a>
 
 
 <img src="assets/project-datalake.svg#gh-dark-mode-only" width="100%" alt="Veterinary Data Lake" /><img src="assets/project-datalake-light.svg#gh-light-mode-only" width="100%" alt="Veterinary Data Lake" />
 
 A team-built data lake for a veterinary clinic whose visits, clinical notes and lab results lived in separate exports. Raw files land in HDFS and are checked against a manifest, Scala Spark SQL standardises three export layouts and links lab results back to their visits, and Hive serves reporting by site, month and visit type. The run verified **14 source files** and reconciled **61,527 clinical visits**, and a benchmark against Hadoop MapReduce produced matching counts.
 
-<sub>Hadoop · HDFS · Spark SQL · Scala · Hive &nbsp;&nbsp; <a href="https://github.com/aaronab810/isit312-bigdata">View repo</a></sub>
+<img src="assets/tools-datalake.svg#gh-dark-mode-only" width="100%" alt="Built with Hadoop, HDFS, Spark SQL, Scala, Hive" /><img src="assets/tools-datalake-light.svg#gh-light-mode-only" width="100%" alt="Built with Hadoop, HDFS, Spark SQL, Scala, Hive" />
+
+<a href="https://github.com/aaronab810/isit312-bigdata">View repo →</a>
 
 
 ## Tech stack
